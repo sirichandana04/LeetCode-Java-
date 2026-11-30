@@ -1,10 +1,13 @@
 Intuition
+
 My initial thought was to find a number whose square is equal to or less than the given integer x. Since we need the integer part of the square root, we need the largest integer whose square does not exceed x.
 
 Approach
+
 We need to find the largest integer whose square is less than or equal to the given number x. Instead of checking every number one by one, we use Binary Search to reduce the search space.
 
 Algorithm(Binary Search)
+
 1)Initialize low = 0, high = x, and ans = 0.
 2)Calculate the middle element using mid = low + (high - low) / 2.
 3)Calculate the square using long square = (long) mid * mid.
